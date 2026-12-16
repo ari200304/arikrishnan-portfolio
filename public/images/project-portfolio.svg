@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dce8d8"/>
+      <stop offset="1" stop-color="#a8c0ae"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fbfcf8"/>
+      <stop offset="1" stop-color="#edf2e8"/>
+    </linearGradient>
+    <clipPath id="portrait">
+      <rect x="801" y="214" width="238" height="302" rx="18"/>
+    </clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#35543c" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="1065" cy="113" r="115" fill="#c6d9bd" opacity=".55"/>
+  <circle cx="151" cy="660" r="166" fill="#eaf0d8" opacity=".6"/>
+  <g filter="url(#shadow)">
+    <rect x="82" y="74" width="1036" height="612" rx="22" fill="url(#panel)"/>
+    <path d="M82 96a22 22 0 0 1 22-22h992a22 22 0 0 1 22 22v52H82z" fill="#fff"/>
+    <circle cx="116" cy="110" r="7" fill="#e98b78"/>
+    <circle cx="141" cy="110" r="7" fill="#e7c56e"/>
+    <circle cx="166" cy="110" r="7" fill="#88b891"/>
+    <rect x="444" y="96" width="316" height="27" rx="13.5" fill="#f1f3ee"/>
+    <text x="128" y="190" fill="#1e3024" font-family="Arial, sans-serif" font-size="18" font-weight="700">arikrishnan</text>
+    <text x="774" y="190" fill="#627365" font-family="Arial, sans-serif" font-size="13">PROJECTS</text>
+    <text x="877" y="190" fill="#627365" font-family="Arial, sans-serif" font-size="13">ABOUT</text>
+    <rect x="968" y="169" width="110" height="35" rx="17.5" fill="#23392b"/>
+    <text x="992" y="192" fill="#f5f7f0" font-family="Arial, sans-serif" font-size="12">CONTACT</text>
+    <text x="146" y="294" fill="#6a8069" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">FRONTEND DEVELOPER</text>
+    <text x="146" y="367" fill="#1c2b21" font-family="Arial, sans-serif" font-size="48" font-weight="700">Building for</text>
+    <text x="146" y="425" fill="#1c2b21" font-family="Arial, sans-serif" font-size="48" font-weight="700">the web.</text>
+    <text x="146" y="474" fill="#68736a" font-family="Arial, sans-serif" font-size="17">Thoughtful, responsive experiences —</text>
+    <text x="146" y="501" fill="#68736a" font-family="Arial, sans-serif" font-size="17">from the first line of code to the last detail.</text>
+    <rect x="146" y="545" width="151" height="45" rx="8" fill="#496d35"/>
+    <text x="170" y="573" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700">VIEW PROJECTS</text>
+    <rect x="801" y="214" width="238" height="302" rx="18" fill="#d2dfc9"/>
+    <image href="./alex-portrait.jpeg" x="801" y="214" width="238" height="302" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+    <rect x="785" y="538" width="270" height="48" rx="24" fill="#e0e9da"/>
+    <circle cx="812" cy="562" r="6" fill="#5b8244"/>
+    <text x="829" y="567" fill="#405242" font-family="Arial, sans-serif" font-size="13">HTML</text>
+    <text x="884" y="567" fill="#405242" font-family="Arial, sans-serif" font-size="13">CSS</text>
+    <text x="929" y="567" fill="#405242" font-family="Arial, sans-serif" font-size="13">JS</text>
+    <text x="967" y="567" fill="#405242" font-family="Arial, sans-serif" font-size="13">REACT</text>
+    <text x="146" y="638" fill="#829083" font-family="Arial, sans-serif" font-size="12">A PERSONAL PORTFOLIO CONCEPT</text>
+  </g>
+</svg>

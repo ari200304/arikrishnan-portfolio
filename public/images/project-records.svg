@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#23374a"/>
+      <stop offset="1" stop-color="#101c29"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8faf8"/>
+      <stop offset="1" stop-color="#e8efeb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#07111a" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="1020" cy="105" r="155" fill="#4a6b75" opacity=".22"/>
+  <circle cx="130" cy="710" r="170" fill="#5f806c" opacity=".18"/>
+  <g filter="url(#shadow)">
+    <rect x="82" y="70" width="1036" height="620" rx="22" fill="url(#panel)"/>
+    <rect x="82" y="70" width="1036" height="94" rx="22" fill="#fdfefd"/>
+    <path d="M82 142h1036v22H82z" fill="#fdfefd"/>
+    <rect x="117" y="99" width="38" height="38" rx="11" fill="#dcebe1"/>
+    <path d="M128 110h16v16h-16z" fill="none" stroke="#426b50" stroke-width="2"/>
+    <text x="171" y="125" fill="#1e3028" font-family="Arial, sans-serif" font-size="18" font-weight="700">Campus records</text>
+    <text x="816" y="124" fill="#687a70" font-family="Arial, sans-serif" font-size="13">STUDENTS</text>
+    <text x="925" y="124" fill="#687a70" font-family="Arial, sans-serif" font-size="13">COURSES</text>
+    <circle cx="1070" cy="117" r="19" fill="#dbe8dd"/>
+    <text x="347" y="215" fill="#24372d" font-family="Arial, sans-serif" font-size="29" font-weight="700">Student records</text>
+    <text x="347" y="245" fill="#79877f" font-family="Arial, sans-serif" font-size="14">Search, review, and manage student information.</text>
+    <rect x="347" y="277" width="498" height="47" rx="9" fill="#fff" stroke="#dce5df"/>
+    <circle cx="370" cy="300" r="7" fill="none" stroke="#82938a" stroke-width="2"/>
+    <path d="m375 305 6 6" stroke="#82938a" stroke-width="2" stroke-linecap="round"/>
+    <text x="395" y="305" fill="#9aa59f" font-family="Arial, sans-serif" font-size="13">Search by name or student ID</text>
+    <rect x="869" y="277" width="205" height="47" rx="9" fill="#426b50"/>
+    <text x="905" y="306" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700">+ ADD STUDENT</text>
+    <rect x="347" y="353" width="727" height="278" rx="12" fill="#fff" stroke="#dce5df"/>
+    <path d="M347 401h727M347 459h727M347 517h727M347 575h727" stroke="#e8eeea"/>
+    <rect x="347" y="353" width="727" height="48" rx="12" fill="#f0f5f1"/>
+    <path d="M347 389h727v12H347z" fill="#f0f5f1"/>
+    <text x="373" y="383" fill="#6c7d73" font-family="Arial, sans-serif" font-size="12" font-weight="700">STUDENT</text>
+    <text x="676" y="383" fill="#6c7d73" font-family="Arial, sans-serif" font-size="12" font-weight="700">STUDENT ID</text>
+    <text x="885" y="383" fill="#6c7d73" font-family="Arial, sans-serif" font-size="12" font-weight="700">STATUS</text>
+    <text x="373" y="437" fill="#33443b" font-family="Arial, sans-serif" font-size="14">Maya Patel</text>
+    <text x="676" y="437" fill="#687a70" font-family="Arial, sans-serif" font-size="13">ST-1042</text>
+    <rect x="884" y="419" width="80" height="25" rx="12" fill="#e4f2e7"/>
+    <text x="900" y="436" fill="#477353" font-family="Arial, sans-serif" font-size="11">ACTIVE</text>
+    <text x="373" y="495" fill="#33443b" font-family="Arial, sans-serif" font-size="14">Arun Kumar</text>
+    <text x="676" y="495" fill="#687a70" font-family="Arial, sans-serif" font-size="13">ST-1043</text>
+    <rect x="884" y="477" width="80" height="25" rx="12" fill="#e4f2e7"/>
+    <text x="900" y="494" fill="#477353" font-family="Arial, sans-serif" font-size="11">ACTIVE</text>
+    <text x="373" y="553" fill="#33443b" font-family="Arial, sans-serif" font-size="14">Sara Joseph</text>
+    <text x="676" y="553" fill="#687a70" font-family="Arial, sans-serif" font-size="13">ST-1044</text>
+    <rect x="884" y="535" width="80" height="25" rx="12" fill="#fff1d8"/>
+    <text x="891" y="552" fill="#9b7434" font-family="Arial, sans-serif" font-size="11">PENDING</text>
+    <text x="373" y="611" fill="#87948c" font-family="Arial, sans-serif" font-size="12">Showing 3 sample records</text>
+  </g>
+</svg>
